@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Particle Swarm Simulator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+  </head>
+  <body>
+    <main class="hud">
+      <h1>Particle Swarm Simulator</h1>
+      <p id="description">Lorenz attractor particle field.</p>
+      <div class="controls">
+        <label>
+          Example
+          <select id="example">
+            <option value="lorenz" selected>Lorenz Attractor</option>
+          </select>
+        </label>
+        <label>
+          Particle Count
+          <input id="count" type="range" min="200" max="2000" value="900" step="50" />
+        </label>
+        <label>
+          Speed
+          <input id="speed" type="range" min="0.2" max="2.5" value="1" step="0.1" />
+        </label>
+        <label>
+          Trail Opacity
+          <input id="trail" type="range" min="0.02" max="0.3" value="0.08" step="0.01" />
+        </label>
+        <label>
+          Sigma
+          <input id="sigma" type="range" min="4" max="20" value="10" step="0.5" />
+        </label>
+        <label>
+          Rho
+          <input id="rho" type="range" min="10" max="40" value="28" step="1" />
+        </label>
+        <label>
+          Beta
+          <input id="beta" type="range" min="1" max="4" value="2.6667" step="0.1" />
+        </label>
+      </div>
+      <button id="reset" type="button">Reset Particles</button>
+    </main>
+    <canvas id="scene"></canvas>
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Lorenz Mode A (Flask)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/app.py",
+      "console": "integratedTerminal",
+      "args": ["--mode", "a"],
+      "justMyCode": true
+    },
+    {
+      "name": "Lorenz Mode B (Native pygame)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/app.py",
+      "console": "integratedTerminal",
+      "args": ["--mode", "b"],
+      "justMyCode": true
+    }
+  ]
+}
